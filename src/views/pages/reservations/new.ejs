@@ -1,0 +1,30 @@
+<h2>Nowa rezerwacja</h2>
+
+<% if (error) { %>
+    <p class="error"><%= error %></p>
+<% } %>
+
+<form method="POST" action="/reservations">
+    <label>
+        Zasób
+        <select name="resourceId" required>
+            <% resources.forEach(r => { %>
+                <option value="<%= r._id %>" <%= form.resourceId === r._id.toString() ? 'selected' : '' %>>
+                    <%= r.name %>
+                </option>
+            <% }) %>
+        </select>
+    </label>
+
+    <label>
+        Od
+        <input type="datetime-local" name="start" value="<%= form.start %>" required>
+    </label>
+
+    <label>
+        Do
+        <input type="datetime-local" name="end" value="<%= form.end %>" required>
+    </label>
+
+    <button type="submit">Zarezerwuj</button>
+</form>

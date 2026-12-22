@@ -1,0 +1,10 @@
+<h2>Lista rezerwacji</h2>
+
+<ul>
+    <% reservations.forEach((r, i) => { %>
+        <li>
+            Rezerwacja <%= i + 1 %>: <strong><%= r.resourceName %></strong>,
+            <%= r.start %> - <%= r.end %>
+        </li>
+    <% }) %>
+</ul>

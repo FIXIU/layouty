@@ -1,0 +1,27 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+.light {
+  background: white;
+  color: black;
+}
+
+.dark {
+  background: oklch(20% 0 0);
+  color: white;
+}
+
+.dark a {
+  color: oklch(85% 0.085 172);
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.error {
+  color: oklch(55% 0.255 29);
+}

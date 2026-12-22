@@ -1,0 +1,15 @@
+<header>
+    <h1>Rezerwacje</h1>
+
+    <nav>
+        <a href="/reservations/new">Nowa rezerwacja</a>
+        <% if (session.user) { %>
+            <a href="/reservations/list">Lista rezerwacji</a>
+            <a href="/resources/new">Dodaj zasób</a>
+            <a href="/auth/logout">Wyloguj</a>
+        <% } else { %>
+            <a href="/auth/login">Logowanie</a>
+            <a href="/auth/register">Rejestracja</a>
+        <% } %>
+    </nav>
+</header>
